@@ -1,0 +1,20 @@
+{
+    "perfil": {
+        "nome": "Lucas",
+        "idade": 16
+    },
+
+    "endereco": {
+        "rua": "Etr do cerne km 25",
+        "numero": 1976,
+        "bairro": "Bateias",
+        "cep": "87020-000",
+        "vf": "Parana"
+    },
+
+    "escolaridade": {
+        "escola": "Colégio Estadual Otalipio Pereira de Andradrade",
+        "curso": "Desenvolvimento de Sistemas",
+        "conclusao": "2026"
+    }
+}
